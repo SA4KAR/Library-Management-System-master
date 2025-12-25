@@ -46,7 +46,7 @@ header('location:manage-publications.php');
          <div class="container">
         <div class="row pad-botm">
             <div class="col-md-12">
-                <h4 class="header-line">Manage Publications</h4>
+                <h4 class="header-line"style="color:white;">Manage Publications</h4>
     </div>
      <div class="row">
     <?php if($_SESSION['error']!="")

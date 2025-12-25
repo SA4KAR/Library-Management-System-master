@@ -1,26 +1,13 @@
 ﻿
-/*=============================================================
-    Authour URI: www.binarytheme.com
-    License: Commons Attribution 3.0
-
-    http://creativecommons.org/licenses/by/3.0/
-
-    100% Free To use For Personal And Commercial Use.
-    IN EXCHANGE JUST GIVE US CREDITS AND TELL YOUR FRIENDS ABOUT US
-   
-    ========================================================  */
-
-
-
-/* =============================================================
-   GENERAL STYLES
- ============================================================ */
 
 body {
     font-family: 'Open Sans', sans-serif;
     line-height:28px;
-    background: black;
-   
+   background-image: url(./../img/pexels-ivo-rainha-527110-1290141.jpg);
+   background-position: center;
+   background-size: cover;
+   background-repeat: no-repeat;
+
 }
 .set-radius-zero {
     border-radius:0px;
@@ -150,7 +137,7 @@ height: 60px;
 }
 
 .chat-widget-name-left {
-   color: #808080;
+   color: #ffffff;
     margin-top: 30px;
     margin-left: 60px;
     text-align:left;

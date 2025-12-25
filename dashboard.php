@@ -10,6 +10,7 @@ else{?>
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head>
+   <link rel="stylesheet" href="./assets/css/style.css">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1" />
     <meta name="description" content="" />
@@ -33,7 +34,7 @@ else{?>
          <div class="container">
         <div class="row pad-botm">
             <div class="col-md-12">
-                <h4 class="header-line">User DASHBOARD</h4>
+                <h4 class="header-line"style="color:white;">User DASHBOARD</h4>
                 
                             </div>
 

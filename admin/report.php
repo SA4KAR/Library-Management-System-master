@@ -46,7 +46,7 @@ if($type=="overdue"){
          <div class="container">
         <div class="row pad-botm">
             <div class="col-md-12">
-                <h4 class="header-line">Report</h4>
+                <h4 class="header-line"style="color:white;">Report</h4>
                 
                             </div>
 
